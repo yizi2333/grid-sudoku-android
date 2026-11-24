@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remaining_digits">余 %1$d</string>
+    <string name="find_digit">查找 %1$d</string>
+    <string name="enter_digit">填入 %1$d</string>
+</resources>

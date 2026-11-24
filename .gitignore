@@ -1,0 +1,8 @@
+/.tooling/
+/.gradle/
+/**/build/
+/local.properties
+/dist/
+*.p12
+*.jks
+__pycache__/
